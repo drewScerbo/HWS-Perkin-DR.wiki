@@ -1,5 +1,13 @@
 Welcome to the HWS-Perkin-DR wiki!
 
+## 11 October 2017
+
+* Sorts dark frames by exposure times. Science frames are correct by the master dark frame with the closest exposure time. If there is no dark with with the same exposure time, scaling is used. Modified science frames are written out as new .fits files in a subdirectory called 'modified images'. 
+* Created a second script that analyzes and histograms the master flats. Histograms are saved as a pdf in the same director along with a statistical summary of each filter.
+NEED TO DO:
+* Write out the master bias, flat, and dark frames to the 'modified images' directory.
+* When given a directory to use, search in nearby directories for missing calibration images. (maybe make as new script?)
+
 ## 13 September 2017
 
 * Add legend to the histogram plot and record the fraction of pixels that are outside of 0.9-1.1 (print that on the histogram screen).   Calculate the standard deviations of the histograms and print on the plot for long term monitoring.   Save the histograms and the relevant info to a plot page for diagnostic plots.
@@ -18,6 +26,5 @@ Drew showed me his working data reduction code in R.
 * make master dark frames of different exposure times  DONE
 * apply the correct dark frame to each science frame
 * implement scaling if the exposure times don't match science frames
-
 
 
