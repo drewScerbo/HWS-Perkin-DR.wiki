@@ -1,5 +1,16 @@
 Welcome to the HWS-Perkin-DR wiki!
 
+## 25 October 2017
+
+Testing was run on a completely different computer with new data and directories. Some problems and new ideas came up:
+* The interactive question should mean the program is either asking the user for every needed type of image or it is searching for every needed type of image by itself not both.
+* Don't look or ask for new darks with exposure times less than 30 seconds.
+* Dark frames should not be scaled when the standard deviation of a frame is greater than the mean of the frame.
+* The directories of which the darks, biases, and flats are found in should be written into the header of the modified image. 
+* Check the size of the image array when first read in, if not the typical size, skip it.
+* Ask if already modified light images should be overwritten or should be skipped.
+* Show path options to data directory then ask for path if not in options. 
+
 ## 11 October 2017
 
 * Sorts dark frames by exposure times. Science frames are correct by the master dark frame with the closest exposure time. If there is no dark with with the same exposure time, scaling is used. Modified science frames are written out as new .fits files in a subdirectory called 'modified images'. 
@@ -26,5 +37,4 @@ Drew showed me his working data reduction code in R.
 * make master dark frames of different exposure times  DONE
 * apply the correct dark frame to each science frame
 * implement scaling if the exposure times don't match science frames
-
 
